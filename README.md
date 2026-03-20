@@ -1,2 +1,3 @@
-# pro-code-reviewer-l67r
-Automated issue comment bot repository
+# Pro Code Reviewer L67R
+
+Automated issue comment bot repository.
